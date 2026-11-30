@@ -7,10 +7,10 @@ import slide2 from "../assets/jsbGroupWebsite/motiv8.jpeg";
 import slide3 from "../assets/jsbGroupWebsite/Website banner-01new1.png";
 import slide4 from "../assets/jsbGroupWebsite/Website banner-02new2.png";
 import slide5 from "../assets/jsbGroupWebsite/Website banner-3new03.png";
-import slide6 from "../assets/jsbGroupWebsite/1213.jpeg";
-import slide7 from "../assets/jsbGroupWebsite/Banner_003.webp";
+// import slide6 from "../assets/jsbGroupWebsite/1213.jpeg";
+import slide6 from "../assets/jsbGroupWebsite/Banner_003.webp";
 
-const slides = [slide1, slide2, slide3, slide4, slide5, slide6, slide7];
+const slides = [slide1, slide2, slide3, slide4, slide5, slide6, ];
 
 const AUTOPLAY_MS = 3000;
 const SLIDE_MS = 800; // must match animation-duration in Hero.css

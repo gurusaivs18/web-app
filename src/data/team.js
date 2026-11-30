@@ -68,7 +68,13 @@ In addition to his role at NOVO Labs, Rushab is the Strategic Director for NB Ve
     {
       name: "Sanal Kumar",
       role: "Business Head",
-      desc: `Sanal Kumar is a Partner at JSB Group, bringing deep professional experience and commitment to the group's values and vision.`,
+      desc: `A mechanical engineer with an MBA in Marketing and over three decades of experience across consumer electronics, brand management, distribution and sourcing. As CEO of Target One LLC, I lead business growth and brand development across the UAE and Qatar, with a focus on building brands from the ground up and establishing strong, sustainable market presence.
+
+My role spans sourcing, brand positioning, market entry and channel development, bringing together the right brands, partners and distribution networks to create long-term business value.
+
+Building enduring relationships with global brands, suppliers and retail partners, while creating the foundations for sustainable growth, is central to how I work.
+
+Core strengths: business leadership, brand development, consumer electronics, strategic sourcing, distribution management, market expansion, channel development and partner relationships.`,
       order: 5,
     },
 
